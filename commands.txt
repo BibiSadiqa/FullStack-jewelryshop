@@ -1,0 +1,53 @@
+npm create vite@latest
+npm install
+npm run dev
+npm install react-router-dom react-toastify
+npm install -D tailwindcss@3 postcss autoprefixer
+
+npx tailwindcss init -p
+
+
+-react router Dom USE FOR
+
+
+
+----------backend
+npm init
+npm i cors dotenv express jsonwebtoken mongoose multer nodemon razorpay stripe validator cloudinary bcrypt
+
+cors= allow frontentid  to access backend
+dotenv= environment variable in our project 
+express= we can create API's
+jsonwebtoken= user authentication , user login
+mongoose= manage database connectivity
+multer= store the images in cloudinary storage
+nodemon= restart the backend whenever new changes in code
+razorpay stripe= setup online payment method
+validator= check data is from user is valid or not
+cloudinary=
+ bcrypt=  encrypt the pswrd and store in our database
+
+
+-----backend folder in project------
+node_modules= in whixh all dependency 
+models= store models for our  mongose where we define the scheme
+ middleware= store backened middleware
+controllers= manages logic of our backend
+config= store all configuration
+routes = manage express server routes
+
+npm run server
+npm install mongodb
+npm install bcryptjs
+
+-------------admin
+npm create vite@latest .
+npm install axios react-router-dom react-toastify
+axios= api call
+react-router-dom= create routes
+react-toastify= display toast notification
+
+npm run dev
+
+
+
